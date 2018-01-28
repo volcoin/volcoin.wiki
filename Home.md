@@ -3,6 +3,6 @@
 
 You can find us at:
 
-Bitcointalk -> 
+Bitcointalk -> https://bitcointalk.org/index.php?topic=2838847.40
 
 Discord -> https://discord.gg/tZ3SkRk
