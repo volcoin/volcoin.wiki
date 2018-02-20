@@ -33,7 +33,7 @@ Unlock and Restart the wallet
 Press button Start to start your VolCoin MasterNode
 
 ## VPS Setup
-Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/aba49f6533a5)
+Get a VPS from a provider like [DigitalOcean](https://m.do.co/c/aba49f6533a5) (with this link you get 10$ free)
 
 Recommended VPS size at least 1gb RAM
 
